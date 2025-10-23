@@ -1,0 +1,109 @@
+/* Center everything on screen */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f8fa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Main app container */
+div {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 350px;
+}
+
+/* App heading */
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+/* Input field */
+input {
+  width: 72%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+/* Add/Update button */
+button {
+  padding: 10px 14px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* List of todos */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+/* Each todo item */
+li {
+  background-color: #f0f4f8;
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+li:hover {
+  background-color: #e2eaf1;
+}
+
+/* Todo text */
+li span {
+  flex: 1;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Edit and Delete buttons */
+li button {
+  background-color: #28a745;
+  margin-left: 5px;
+}
+
+li button:hover {
+  background-color: #1e7e34;
+}
+
+li button:last-child {
+  background-color: #dc3545;
+}
+
+li button:last-child:hover {
+  background-color: #b02a37;
+}
